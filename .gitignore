@@ -1,0 +1,11 @@
+#dependencias
+node_modules/
+.env
+logs/
+*.log
+dist/
+build/
+.vscode/
+.idea/
+.ds_store
+thumbs.db
